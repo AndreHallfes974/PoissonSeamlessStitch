@@ -1,0 +1,14 @@
+[project]
+name = "comfyui-nano-seamless-stitch"
+description = "Nano-precision zero-color-shift local inpaint stitchers for ComfyUI featuring 32-bit OKLab boundary-ring lock, Guided Filter edge snapping, Laplacian Multi-Band & Poisson blending."
+version = "2.0.0"
+license = { file = "LICENSE" }
+dependencies = ["torch", "numpy", "opencv-python"]
+
+[project.urls]
+Repository = "https://github.com/AndreHallfes974/PoissonSeamlessStitch"
+
+[tool.comfy]
+PublisherId = ""
+DisplayName = "ComfyUI Nano Seamless Stitch (Poisson & Multi-Band)"
+Icon = ""
